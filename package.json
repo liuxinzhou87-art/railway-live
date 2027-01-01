@@ -1,0 +1,15 @@
+{
+  "name": "railway-live",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "中国铁路实时地图：卫星影像上叠加全国铁路网、车站与实时列车位置（按时刻表 + 车站大屏晚点推算）",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "serve": "node scripts/server.mjs",
+    "annotate": "node scripts/annotate.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/check.mjs"
+  }
+}
